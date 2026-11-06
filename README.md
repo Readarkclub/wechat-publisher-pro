@@ -38,7 +38,7 @@ cp .env.example .env
 
 ```bash
 # 微信公众号配置（必需）
-WECHAT_APPID=wx1234567890abcdef
+WECHAT_APPID=your_app_id_here
 WECHAT_SECRET=your_app_secret_here
 
 # 智谱AI配置（封面生成，推荐）
